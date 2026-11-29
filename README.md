@@ -16,7 +16,8 @@ Minecraft: Project Dawn is the Quality of Life mod for the Infdev. It exploring 
 
 ## Paulscode Fix instruction
 
-For Alpha 1.2 and lower
+**For Alpha 1.2 and lower**
+
 As now I testing custom paulscode fix for the MultiMC/Prism Launcher.
 For Prism Launcher you need to Import Component as Json in Version tab 
 For MultiMC you need to Add Empty, use Paulscode as name and org.projectdawn.paulscodefix, then open it with Edit and replace it content with the attached json one
